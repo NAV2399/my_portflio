@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Naveen Raghavan Palani – Portfolio</title>
+  <style>
+    /* Basic reset and typography */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f7f9fc;
+      color: #333;
+      line-height: 1.6;
+    }
+    h1, h2, h3 {
+      margin: 0;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    /* Hero section with decorative background */
+    .hero {
+      height: 300px;
+      background-image: url('data:image/jpeg;base64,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  ... truncated for brevity ... ');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #ffffff;
+      text-shadow: 0 1px 3px rgba(0,0,0,0.4);
+    }
+    
+    /* Navigation bar styling */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    }
+    .navbar ul {
+      margin: 0;
+      padding: 10px 20px;
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    .navbar li {
+      display: inline;
+    }
+    .navbar a {
+      color: #503e75;
+      font-weight: bold;
+      text-decoration: none;
+      padding: 6px 10px;
+      border-radius: 4px;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+    .navbar a:hover,
+    .navbar a:focus {
+      background-color: #e9dff7;
+      color: #322654;
+    }
+
+    /* Card interaction styles */
+    .section {
+      cursor: pointer;
+      transition: box-shadow 0.3s ease, transform 0.3s ease;
+    }
+    .section.active {
+      /* Apply a stronger glow and slight lift when a section is clicked */
+      box-shadow: 0 0 25px rgba(96, 74, 132, 0.6), 0 0 45px rgba(96, 74, 132, 0.3);
+      transform: translateY(-3px);
+    }
+
+    /* Project image styling */
+    .project img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .hero h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 1.2em;
+      max-width: 600px;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+    .section {
+      margin-bottom: 40px;
+    }
+    .section h2 {
+      color: #1a4e8a;
+      margin-bottom: 10px;
+      border-bottom: 2px solid #e0e6ef;
+      padding-bottom: 5px;
+    }
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .skills-grid div {
+      background-color: #e9f1fb;
+      color: #1a4e8a;
+      padding: 8px 12px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+    .project {
+      margin-bottom: 25px;
+    }
+    .project h3 {
+      margin: 0 0 5px;
+      color: #1a4e8a;
+    }
+    .project p {
+      margin: 0;
+    }
+    .contact p {
+      margin: 5px 0;
+    }
+    /* Footer styling */
+    .footer {
+      background-color: #1a4e8a;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+      font-size: 0.85em;
+    }
+
+    /*
+      Override the hero background image to reference an external file.  The file
+      `unicorn_bg.jpg` resides in the same directory as this HTML document and
+      will be loaded at runtime.  Using an external file keeps the HTML
+      lightweight compared with embedding a long base64 encoded image.  If you
+      relocate the HTML file, copy the image along with it to maintain the
+      background.
+    */
+    .hero {
+      /* Use the dreamy pastel unicorn background image for the hero */
+      background-image: url('unicorn_bg.jpg');
+    }
+
+    /*
+      Unicorn theme adjustments
+      These overrides apply a cohesive pastel palette, glowing headings and
+      card‑like sections to create a whimsical yet professional look.  They
+      override earlier definitions so they should appear after previous styles.
+    */
+    body {
+      /* replace plain white with a glossy pastel gradient */
+      background: linear-gradient(180deg, #fdf2ff 0%, #f5e6fc 50%, #f8faff 100%);
+    }
+
+    /* Style each content section as a semi‑transparent card */
+    .section {
+      margin-bottom: 40px;
+      padding: 30px;
+      background-color: rgba(255, 255, 255, 0.8);
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    .section h2 {
+      color: #6d4c9d; /* rich purple for unicorn vibe */
+      margin-bottom: 12px;
+      border-bottom: 2px solid #e0cdf5;
+      padding-bottom: 6px;
+    }
+
+    .skills-grid div {
+      background-color: #f2e9fb;
+      color: #503e75;
+      padding: 8px 14px;
+      border-radius: 20px;
+      font-size: 0.9em;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    }
+
+    .project {
+      margin-bottom: 30px;
+    }
+
+    .project h3 {
+      color: #6d4c9d;
+      margin-bottom: 6px;
+    }
+
+    .project p {
+      margin: 0;
+    }
+
+    .hero {
+      height: 350px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #ffffff;
+    }
+
+    .hero h1 {
+      /* enlarge and brighten the name for extra contrast */
+      font-size: 2.8em;
+      margin-bottom: 12px;
+      padding: 12px 24px;
+      /* Use a light pastel backdrop instead of a dark overlay to make the
+         text pop.  A semi‑transparent lavender gives a soft glow while
+         providing good contrast against the hero background. */
+      background: rgba(245, 235, 255, 0.85);
+      border-radius: 12px;
+      /* Add a stronger glow around the name to emphasise it – multiple
+         layered shadows create a halo effect reminiscent of a unicorn theme. */
+      box-shadow: 0 0 15px rgba(255, 255, 255, 0.7), 0 0 30px rgba(255, 255, 255, 0.5);
+      /* Darken the text colour to improve contrast against the light backdrop,
+         and give it a subtle outer glow for extra emphasis. */
+      color: #322654;
+      text-shadow: 0 0 8px rgba(255, 255, 255, 0.6), 0 0 12px rgba(245, 235, 255, 0.8);
+    }
+
+    .hero p {
+      font-size: 1.25em;
+      max-width: 650px;
+      /* Use a light glossy backdrop to match the unicorn aesthetic and
+         improve readability.  The pastel tint complements the hero title. */
+      background: rgba(245, 235, 255, 0.75);
+      padding: 8px 16px;
+      border-radius: 8px;
+      color: #322654;
+      /* Soft glow to help the text stand out without using a dark overlay */
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.4);
+    }
+
+    .footer {
+      background-color: #6d4c9d;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation bar for basic UI navigation -->
+  <nav class="navbar">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <!-- Hero section with a simplified tagline.  The header uses a pastel gradient
+       background and a glowing name banner to grab attention without heavy
+       ornamentation.  Removing the location keeps the contact details focused
+       and modern. -->
+  <div class="hero">
+    <h1>Naveen Raghavan Palani</h1>
+    <p>Data Engineer and cloud developer building reliable, sustainable data platforms.</p>
+  </div>
+  <div class="container">
+    <section class="section" id="about">
+      <h2>About Me</h2>
+      <p>I’m a data engineer with a strong background in software engineering and cloud technologies. I specialize in designing, building, and optimizing ETL/ELT data pipelines using SQL, Python, and Bash scripting across Azure, AWS, Snowflake, and Databricks. My recent work includes implementing Microsoft Sustainability Manager for Lululemon to ingest, configure, calculate emissions, and deploy sustainability data, as well as automating and securing cloud data architectures.</p>
+      <p>I hold postgraduate certificates in AI &amp; Machine Learning Implementation and Project Management, and a Bachelor of Engineering in Electronics and Communication. I’m committed to continuous learning and applying emerging technologies to deliver robust, scalable solutions.</p>
+    </section>
+    <section class="section" id="skills">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div>SQL &amp; PostgreSQL</div>
+        <div>Python &amp; Bash</div>
+        <div>Azure &amp; AWS</div>
+        <div>Snowflake &amp; Databricks</div>
+        <div>ETL/ELT Pipelines</div>
+        <div>Data Modeling &amp; Migrations</div>
+        <div>CI/CD &amp; Agile</div>
+        <div>Automation &amp; Analytics</div>
+        <div>Microsoft Sustainability Manager</div>
+        <div>Git &amp; Version Control</div>
+        <div>Problem Solving &amp; Troubleshooting</div>
+        <div>Communication &amp; Collaboration</div>
+      </div>
+    </section>
+    <section class="section" id="projects">
+      <h2>Projects</h2>
+      <div class="project">
+        <!-- Sustainability project card with image -->
+        <img src="sustainability.jpg" alt="Sustainability Data Platform project image">
+        <h3>Sustainability Data Platform (Lululemon)</h3>
+        <p>Implemented Microsoft Sustainability Manager to ingest, configure and calculate emissions data. Automated ETL workflows across Azure, Snowflake and Databricks, enhanced data architecture and security, and delivered dashboards that improved audit accuracy by 25%.</p>
+      </div>
+      <div class="project">
+        <!-- Real‑time sales forecasting card with image -->
+        <img src="sales_pipeline.jpg" alt="Real-Time Sales Forecasting Pipeline project image">
+        <h3>Real‑Time Sales Forecasting Pipeline</h3>
+        <p>Developed real‑time ETL pipelines using Python, SQL, Spark and Snowflake to process large‑scale sales data. Applied predictive analytics and automation to improve inventory planning by 20% and built interactive dashboards in Power BI for anomaly detection and KPI monitoring.</p>
+      </div>
+      <div class="project">
+        <!-- Urban infrastructure risk mapper card with image -->
+        <img src="urban_infrastructure.jpg" alt="Urban Infrastructure Risk Mapper project image">
+        <h3>Urban Infrastructure Risk Mapper</h3>
+        <p>Created a GIS-based tool with Python, ArcGIS and Power BI to identify vulnerabilities in urban zones. Preprocessed and enriched spatial datasets with GeoPandas, visualized risk scores through interactive maps and improved zoning allocation efficiency by 25%.</p>
+      </div>
+    </section>
+    <section class="section" id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:nraghavanpalani@gmail.com">nraghavanpalani@gmail.com</a></p>
+      <p>Phone: <a href="tel:+12896233812">+1 289 623 3812</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/nraghavanpalani" target="_blank">linkedin.com/in/nraghavanpalani</a></p>
+      <p>GitHub: <a href="https://github.com/NAV2399" target="_blank">github.com/NAV2399</a></p>
+    </section>
+  </div>
+  <div class="footer">
+    &copy; 2025 Naveen Raghavan Palani. All rights reserved.
+  </div>
+  <!-- Script to add interactive glow effect on section click.  When a user
+       clicks on any content section, the 'active' class is applied to that
+       section and removed from the others, adding a gentle glow and lift. -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var sections = document.querySelectorAll('.section');
+      sections.forEach(function (section) {
+        section.addEventListener('click', function () {
+          sections.forEach(function (sec) {
+            sec.classList.remove('active');
+          });
+          section.classList.add('active');
+        });
+      });
+    });
+  </script>
+</body>
+</html>
